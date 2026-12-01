@@ -1,0 +1,11 @@
+cd ~/f1tenth_gym_ros
+docker compose up
+Open http://localhost:8080/vnc.html in your browser and click Connect.
+In a second terminal, enter the container and launch the sim:
+docker ps                                   # find the container name
+docker exec -it <container_name> /bin/bash
+docker exec -it f1tenth_gym_ros-sim-1 /bin/bash (to enter in the container)
+source /opt/ros/foxy/setup.bash
+source install/local_setup.bash
+ros2 launch f1tenth_gym_ros gym_bridge_launch.py (launching file)
+
