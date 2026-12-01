@@ -1,3 +1,4 @@
+I got result at whisker length- 1.25, whisker count -9 and 17 speed 1.0
 # Whisker-filter-with-wall-follower
 Ability to sense the environment
 1	Simulator
