@@ -31,8 +31,8 @@ Parameters evaluated:
 
 | Parameter | Value |
 |---|---:|
-| Whisker length | 1.5 m |
-| Whisker count | 9 |
+| Whisker length | 1.25 m |
+| Whisker count | 9 and 17|
 | Speed | 1.0 m/s |
 
 ## Performance Analysis
