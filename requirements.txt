@@ -1,0 +1,7 @@
+# Python dependencies for Whisker Filter with Wall Follower
+# ROS 2 packages (rclpy, sensor_msgs, ackermann_msgs, etc.) are provided
+# by the ROS 2 installation and should not be installed with pip.
+
+numpy
+matplotlib
+pandas
